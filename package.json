@@ -1,0 +1,22 @@
+{
+  "name": "email-verification-code-api",
+  "version": "1.0.0",
+  "description": "Email verification code extraction API",
+  "main": "api/index.js",
+  "scripts": {
+    "dev": "vercel dev",
+    "build": "echo 'No build step required'",
+    "start": "node api/index.js",
+    "test": "node test.js"
+  },
+  "dependencies": {
+    "mailparser": "^3.6.5",
+    "node-fetch": "^2.7.0"
+  },
+  "devDependencies": {
+    "vercel": "^32.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+} 
